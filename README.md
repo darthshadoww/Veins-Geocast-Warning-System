@@ -2,7 +2,7 @@
 
 ## 🎓 Project Info
 * **Course:** BLM4900 - Advanced Network Programming (İleri Ağ Programlama)
-* **Student:** [Senin Adın Soyadın]
+* **Student:** MELIH ALCIK
 * **Instructor:** Assoc. Prof. Z. Cihan TAYŞİ
 * **Frameworks:** Veins 5.2, OMNeT++, SUMO
 
